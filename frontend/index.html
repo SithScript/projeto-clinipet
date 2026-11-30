@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CliniPet · Clínica Veterinária</title>
+  <meta name="description" content="Painel da CliniPet: prontuário, vacinas, estoque e faturamento." />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="Navegação principal">
+      <a class="brand" href="#/painel" aria-label="CliniPet - ir para o painel">
+        <img src="assets/logo.png" alt="CliniPet - Clínica Veterinária" />
+      </a>
+      <nav id="nav"></nav>
+      <p class="sidebar-foot">MySQL · API REST · UUID</p>
+    </aside>
+    <main class="main">
+      <div id="view" tabindex="-1" aria-live="polite"></div>
+    </main>
+  </div>
+
+  <dialog id="modal"></dialog>
+  <dialog id="confirm" class="small"></dialog>
+  <div id="toasts" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
